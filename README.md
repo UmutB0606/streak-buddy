@@ -1,17 +1,43 @@
-# streak_buddy
+# streak-buddy 🔥
 
-A new Flutter project.
+A social habit tracking app built with Flutter & Firebase. Stay accountable by tracking habits together with a partner.
 
-## Getting Started
+## Features
 
-This project is a starting point for a Flutter application.
+- ✅ **Habit tracking** — Create habits and mark them complete daily
+- 🔐 **Firebase auth** — Email/password sign up and login
+- 🤝 **Partner system** — Link with a friend and follow each other's progress
 
-A few resources to get you started if this is your first Flutter project:
+## Requirements
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+- Flutter 3.x+
+- Firebase project (Firestore + Authentication enabled)
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Setup
+
+```bash
+git clone https://github.com/UmutB0606/streak-buddy.git
+cd streak-buddy/streak_buddy
+flutter pub get
+```
+
+Configure Firebase:
+
+```bash
+flutterfire configure --project=your-firebase-project-id
+```
+
+Then run:
+
+```bash
+flutter run
+```
+
+> ⚠️ Make sure your project path contains no non-ASCII characters (e.g. avoid putting it inside a folder named "Masaüstü" on Windows — Gradle will fail).
+
+## Tech Stack
+
+- **Flutter** — UI & app logic
+- **Firebase Auth** — User authentication
+- **Cloud Firestore** — Real-time habit & user data
+- **Riverpod** — State management
