@@ -1,0 +1,48 @@
+name: streak_buddy
+description: Social habit tracker with photo proof
+publish_to: 'none'
+
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # State
+  flutter_riverpod: ^2.5.1
+  shared_preferences: ^2.3.2
+  flutter_local_notifications: ^18.0.0
+
+  # Navigation
+  go_router: ^14.2.0
+
+  # Firebase
+  firebase_core: ^3.4.0
+  firebase_auth: ^5.1.0
+  cloud_firestore: ^5.2.0
+  firebase_storage: ^12.1.0
+  firebase_messaging: ^15.1.0
+
+  # Google Sign In
+  google_sign_in: ^6.2.1
+
+  # Camera & Image
+  camera: ^0.11.0
+  image_picker: ^1.1.2
+  flutter_image_compress: ^2.3.0
+
+  # UI
+  cached_network_image: ^3.3.1
+
+  # Utils
+  uuid: ^4.4.2
+  intl: ^0.19.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
